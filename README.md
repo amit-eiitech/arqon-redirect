@@ -1,5 +1,14 @@
 # Eii Arqon Redirect
 
+![Arqon Redirect - SEO redirect manager for Laravel and Filament](docs/images/arqon-redirect.png)
+
+[![Latest Version](https://img.shields.io/packagist/v/eii/arqon-redirect?style=flat-square&color=blue)](https://packagist.org/packages/eii/arqon-redirect)
+[![Total Downloads](https://img.shields.io/packagist/dt/eii/arqon-redirect?style=flat-square&color=success)](https://packagist.org/packages/eii/arqon-redirect)
+[![License](https://img.shields.io/packagist/l/eii/arqon-redirect?style=flat-square)](https://packagist.org/packages/eii/arqon-redirect)
+![PHP 8.2+](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white)
+![Filament 5](https://img.shields.io/badge/Filament-5.x-FDAE4B?style=flat-square)
+[![GitHub Stars](https://img.shields.io/github/stars/amit-eiitech/arqon-redirect?style=flat-square)](https://github.com/amit-eiitech/arqon-redirect)
+
 SEO redirect management for Laravel and Filament 5. Manage source paths,
 destinations, HTTP redirect status codes, and whether each redirect is active
 from a Filament resource.
@@ -67,8 +76,16 @@ that icon.
   authorization setup. Define a `SeoRedirectPolicy` if panel users need
   different levels of access.
 
-## Security
+## License
 
-Please report vulnerabilities privately using the contact details and
-instructions in [SECURITY.md](SECURITY.md). Do not report security issues in
-public issue trackers.
+This package is open-sourced software licensed under the [MIT License](LICENSE).
+
+---
+
+<img src="https://github.com/amit-eiitech.png" alt="Alt text" width="56">
+
+**Developed and maintained by [Amit Haldar](https://github.com/amit-eiitech)**
+
+From [Eii Tech Solutions](https://eiitechsolutions.com)
+
+If you find this package useful, consider giving it a ⭐ on [GitHub](https://github.com/amit-eiitech/arqon-redirect)!
